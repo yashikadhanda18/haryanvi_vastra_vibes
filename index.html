@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Haryanvi Vastra Vibes — Premium ethnic & modern clothing brand inspired by the rich Haryanvi culture. Shop traditional kurtas, ghaghra-choli, dupattas & more.">
+  <meta name="keywords"
+    content="Haryanvi clothing, ethnic wear, traditional Indian fashion, kurta, ghaghra choli, dupatta, Haryana fashion">
+  <title>Haryanvi Vastra Vibes — Tradition Meets Modern Fashion</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Outfit:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ========== ANNOUNCEMENT BAR ========== -->
+  <div class="announcement-bar" id="announcement-bar">
+    <div class="announcement-content">
+      <span>✨ Free Shipping on Orders Above ₹1999 | Use Code <strong>VIBES20</strong> for 20% Off ✨</span>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="header" id="header">
+    <nav class="navbar">
+      <div class="nav-left">
+        <a href="#home" class="logo" id="logo">
+          <span class="logo-icon">𑁍</span>
+          <div class="logo-text">
+            <span class="brand-name">Haryanvi Vastra Vibes</span>
+            <span class="brand-tagline">Tradition Meets Style</span>
+          </div>
+        </a>
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#shop" class="nav-link" data-section="shop">Shop</a></li>
+        <li><a href="#new-arrivals" class="nav-link" data-section="new-arrivals">New Arrivals</a></li>
+        <li><a href="#traditional" class="nav-link" data-section="traditional">Traditional</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About Us</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <button class="nav-icon-btn" id="search-btn" aria-label="Search">
+          <i class="fas fa-search"></i>
+        </button>
+        <button class="nav-icon-btn" id="wishlist-btn" aria-label="Wishlist">
+          <i class="far fa-heart"></i>
+          <span class="badge">3</span>
+        </button>
+        <button class="nav-icon-btn" id="cart-btn" aria-label="Shopping Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="badge">2</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Search overlay -->
+    <div class="search-overlay" id="search-overlay">
+      <div class="search-container">
+        <input type="text" class="search-input" placeholder="Search for kurtas, ghaghra, dupatta..." id="search-input">
+        <button class="search-close" id="search-close"><i class="fas fa-times"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-slider" id="hero-slider">
+      <!-- Slide 1 -->
+      <div class="hero-slide active" data-slide="0">
+        <div class="hero-bg"
+          style="background-image: url('https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=1920&q=80')">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-badge" data-aos="fade-down">New Season 2026</span>
+          <h1 class="hero-title" data-aos="fade-up">
+            <span class="hero-title-line">The Pride of</span>
+            <span class="hero-title-line accent">Haryanvi Heritage</span>
+          </h1>
+          <p class="hero-subtitle" data-aos="fade-up">Embrace the bold spirit of Haryana with our handcrafted ethnic
+            collection — where tradition dances with contemporary elegance.</p>
+          <div class="hero-actions" data-aos="fade-up">
+            <a href="#shop" class="btn btn-primary">
+              <span>Explore Collection</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#new-arrivals" class="btn btn-outline">New Arrivals</a>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="hero-slide" data-slide="1">
+        <div class="hero-bg"
+          style="background-image: url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=1920&q=80')">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-badge">Handcrafted Excellence</span>
+          <h1 class="hero-title">
+            <span class="hero-title-line">Royal Haryanvi</span>
+            <span class="hero-title-line accent">Traditional Wear</span>
+          </h1>
+          <p class="hero-subtitle">Discover outfits woven with centuries of Haryanvi craftsmanship, designed for the
+            modern soul.</p>
+          <div class="hero-actions">
+            <a href="#traditional" class="btn btn-primary">
+              <span>Shop Traditional</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#about" class="btn btn-outline">Our Story</a>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="hero-slide" data-slide="2">
+        <div class="hero-bg"
+          style="background-image: url('https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=1920&q=80')">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-badge">Festival Special</span>
+          <h1 class="hero-title">
+            <span class="hero-title-line">Celebrate in</span>
+            <span class="hero-title-line accent">Haryanvi Style</span>
+          </h1>
+          <p class="hero-subtitle">Make every festive occasion grand with our premium ethnic ensembles crafted by master
+            artisans.</p>
+          <div class="hero-actions">
+            <a href="#shop" class="btn btn-primary">
+              <span>Festival Collection</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline">Custom Orders</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Slider controls -->
+    <div class="hero-dots">
+      <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
+      <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+      <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES BAR ========== -->
+  <section class="features-bar">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-item">
+          <i class="fas fa-truck"></i>
+          <div>
+            <strong>Free Shipping</strong>
+            <span>On orders above ₹1999</span>
+          </div>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-undo"></i>
+          <div>
+            <strong>Easy Returns</strong>
+            <span>7-day return policy</span>
+          </div>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-gem"></i>
+          <div>
+            <strong>Premium Quality</strong>
+            <span>Handcrafted with care</span>
+          </div>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-lock"></i>
+          <div>
+            <strong>Secure Payments</strong>
+            <span>100% secure checkout</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CATEGORIES ========== -->
+  <section class="categories-section" id="shop">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Curated Collections</span>
+        <h2 class="section-title">Shop by Category</h2>
+        <p class="section-desc">Explore our handpicked categories that celebrate the essence of Haryanvi fashion culture
+        </p>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card" id="cat-men">
+          <div class="category-img">
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&q=80"
+              alt="Men's Traditional Wear" loading="lazy">
+          </div>
+          <div class="category-overlay">
+            <h3>Men's Collection</h3>
+            <p>Kurtas, Dhotis & More</p>
+            <a href="#" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="category-card featured" id="cat-women">
+          <div class="category-img">
+            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=600&q=80"
+              alt="Women's Traditional Wear" loading="lazy">
+          </div>
+          <div class="category-overlay">
+            <h3>Women's Collection</h3>
+            <p>Ghaghra, Suits & Dupattas</p>
+            <a href="#" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="category-card" id="cat-accessories">
+          <div class="category-img">
+            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&q=80" alt="Accessories"
+              loading="lazy">
+          </div>
+          <div class="category-overlay">
+            <h3>Accessories</h3>
+            <p>Jewelry, Pagri & Mojari</p>
+            <a href="#" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="category-card" id="cat-festive">
+          <div class="category-img">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&q=80" alt="Festive Wear"
+              loading="lazy">
+          </div>
+          <div class="category-overlay">
+            <h3>Festive Specials</h3>
+            <p>Teej, Holi & Wedding</p>
+            <a href="#" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEW ARRIVALS ========== -->
+  <section class="new-arrivals-section" id="new-arrivals">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Just Dropped</span>
+        <h2 class="section-title">New Arrivals</h2>
+        <p class="section-desc">Fresh styles inspired by the vibrant Haryanvi heritage, designed for the modern you</p>
+      </div>
+      <div class="products-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="men">Men</button>
+        <button class="filter-btn" data-filter="women">Women</button>
+        <button class="filter-btn" data-filter="accessories">Accessories</button>
+      </div>
+      <div class="products-grid" id="new-arrivals-grid">
+        <!-- Product 1 -->
+        <div class="product-card" data-category="men" id="product-1">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=500&q=80"
+              alt="Royal Maroon Kurta Set" loading="lazy" class="product-img">
+            <div class="product-badges">
+              <span class="badge-new">New</span>
+            </div>
+            <div class="product-actions">
+              <button class="action-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+              <button class="action-btn" aria-label="Quick view"><i class="far fa-eye"></i></button>
+              <button class="action-btn" aria-label="Add to cart"><i class="fas fa-shopping-bag"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Men's Ethnic</span>
+            <h3 class="product-name">Royal Maroon Kurta Set</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(124)</span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">₹2,499</span>
+              <span class="original-price">₹3,999</span>
+              <span class="discount">38% off</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-category="women" id="product-2">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=500&q=80"
+              alt="Mustard Ghaghra Choli" loading="lazy" class="product-img">
+            <div class="product-badges">
+              <span class="badge-new">New</span>
+              <span class="badge-hot">Hot</span>
+            </div>
+            <div class="product-actions">
+              <button class="action-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+              <button class="action-btn" aria-label="Quick view"><i class="far fa-eye"></i></button>
+              <button class="action-btn" aria-label="Add to cart"><i class="fas fa-shopping-bag"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Women's Ethnic</span>
+            <h3 class="product-name">Mustard Ghaghra Choli Set</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(89)</span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">₹4,999</span>
+              <span class="original-price">₹7,499</span>
+              <span class="discount">33% off</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-category="women" id="product-3">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=500&q=80" alt="Phulkari Dupatta"
+              loading="lazy" class="product-img">
+            <div class="product-badges">
+              <span class="badge-new">New</span>
+            </div>
+            <div class="product-actions">
+              <button class="action-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+              <button class="action-btn" aria-label="Quick view"><i class="far fa-eye"></i></button>
+              <button class="action-btn" aria-label="Add to cart"><i class="fas fa-shopping-bag"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Women's Accessories</span>
+            <h3 class="product-name">Phulkari Silk Dupatta</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="far fa-star"></i>
+              <span>(67)</span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">₹1,299</span>
+              <span class="original-price">₹1,999</span>
+              <span class="discount">35% off</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-category="men" id="product-4">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1604695573706-53170668f6a6?w=500&q=80" alt="Beige Dhoti Kurta"
+              loading="lazy" class="product-img">
+            <div class="product-badges">
+              <span class="badge-new">New</span>
+            </div>
+            <div class="product-actions">
+              <button class="action-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+              <button class="action-btn" aria-label="Quick view"><i class="far fa-eye"></i></button>
+              <button class="action-btn" aria-label="Add to cart"><i class="fas fa-shopping-bag"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Men's Ethnic</span>
+            <h3 class="product-name">Classic Beige Dhoti Kurta</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(203)</span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">₹1,899</span>
+              <span class="original-price">₹2,999</span>
+              <span class="discount">37% off</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" data-category="women" id="product-5">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500&q=80" alt="Maroon Bridal Suit"
+              loading="lazy" class="product-img">
+            <div class="product-badges">
+              <span class="badge-hot">Bestseller</span>
+            </div>
+            <div class="product-actions">
+              <button class="action-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+              <button class="action-btn" aria-label="Quick view"><i class="far fa-eye"></i></button>
+              <button class="action-btn" aria-label="Add to cart"><i class="fas fa-shopping-bag"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Women's Ethnic</span>
+            <h3 class="product-name">Maroon Embroidered Suit</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(312)</span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">₹3,499</span>
+              <span class="original-price">₹5,499</span>
+              <span class="discount">36% off</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card" data-category="accessories" id="product-6">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500&q=80"
+              alt="Gold Kundan Jewelry Set" loading="lazy" class="product-img">
+            <div class="product-badges">
+              <span class="badge-new">New</span>
+            </div>
+            <div class="product-actions">
+              <button class="action-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+              <button class="action-btn" aria-label="Quick view"><i class="far fa-eye"></i></button>
+              <button class="action-btn" aria-label="Add to cart"><i class="fas fa-shopping-bag"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Accessories</span>
+            <h3 class="product-name">Gold Kundan Jewelry Set</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="far fa-star"></i>
+              <span>(56)</span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">₹2,199</span>
+              <span class="original-price">₹3,499</span>
+              <span class="discount">37% off</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card" data-category="men" id="product-7">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500&q=80" alt="Gold Sherwani Set"
+              loading="lazy" class="product-img">
+            <div class="product-badges">
+              <span class="badge-hot">Trending</span>
+            </div>
+            <div class="product-actions">
+              <button class="action-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+              <button class="action-btn" aria-label="Quick view"><i class="far fa-eye"></i></button>
+              <button class="action-btn" aria-label="Add to cart"><i class="fas fa-shopping-bag"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Men's Ethnic</span>
+            <h3 class="product-name">Gold Embroidered Sherwani</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(178)</span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">₹8,999</span>
+              <span class="original-price">₹14,999</span>
+              <span class="discount">40% off</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card" data-category="women" id="product-8">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500&q=80" alt="Festive Lehenga Set"
+              loading="lazy" class="product-img">
+            <div class="product-badges">
+              <span class="badge-new">New</span>
+              <span class="badge-hot">Premium</span>
+            </div>
+            <div class="product-actions">
+              <button class="action-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+              <button class="action-btn" aria-label="Quick view"><i class="far fa-eye"></i></button>
+              <button class="action-btn" aria-label="Add to cart"><i class="fas fa-shopping-bag"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Women's Ethnic</span>
+            <h3 class="product-name">Festive Lehenga Ensemble</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(95)</span>
+            </div>
+            <div class="product-price">
+              <span class="current-price">₹6,999</span>
+              <span class="original-price">₹11,999</span>
+              <span class="discount">42% off</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BANNER / PARALLAX ========== -->
+  <section class="parallax-banner">
+    <div class="parallax-bg"
+      style="background-image: url('https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=1920&q=80')"></div>
+    <div class="parallax-overlay"></div>
+    <div class="parallax-content">
+      <span class="parallax-tag">Limited Time Offer</span>
+      <h2>Festive Season Sale</h2>
+      <p>Up to <strong>50% Off</strong> on Traditional Haryanvi Wear</p>
+      <div class="countdown" id="countdown">
+        <div class="countdown-item">
+          <span class="countdown-num" id="days">12</span>
+          <span class="countdown-label">Days</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="hours">08</span>
+          <span class="countdown-label">Hours</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="minutes">45</span>
+          <span class="countdown-label">Minutes</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="seconds">30</span>
+          <span class="countdown-label">Seconds</span>
+        </div>
+      </div>
+      <a href="#shop" class="btn btn-primary btn-lg">Shop the Sale</a>
+    </div>
+  </section>
+
+  <!-- ========== TRADITIONAL COLLECTION ========== -->
+  <section class="traditional-section" id="traditional">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Heritage Craftsmanship</span>
+        <h2 class="section-title">Traditional Collection</h2>
+        <p class="section-desc">Authentic Haryanvi attire meticulously handcrafted by skilled artisans preserving
+          centuries-old techniques</p>
+      </div>
+      <div class="traditional-grid">
+        <!-- Traditional Card 1 -->
+        <div class="traditional-card" id="trad-1">
+          <div class="traditional-img">
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=700&q=80"
+              alt="Haryanvi Pagri Collection" loading="lazy">
+            <div class="traditional-label">Handwoven</div>
+          </div>
+          <div class="traditional-info">
+            <div class="traditional-tag">Men's Traditional</div>
+            <h3>Haryanvi Pagri & Kurta</h3>
+            <p>Authentic hand-tied Pagri paired with embroidered kurta sets — a statement of Haryanvi pride and valor.
+            </p>
+            <div class="traditional-meta">
+              <span class="traditional-price">Starting ₹1,599</span>
+              <a href="#" class="traditional-link">View Collection <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Traditional Card 2 -->
+        <div class="traditional-card reverse" id="trad-2">
+          <div class="traditional-img">
+            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=700&q=80"
+              alt="Ghaghra Choli Collection" loading="lazy">
+            <div class="traditional-label">Artisanal</div>
+          </div>
+          <div class="traditional-info">
+            <div class="traditional-tag">Women's Traditional</div>
+            <h3>Ghaghra Choli with Odhni</h3>
+            <p>Vibrant ghaghra choli sets adorned with mirror work and phulkari embroidery — the soul of Haryanvi
+              femininity.</p>
+            <div class="traditional-meta">
+              <span class="traditional-price">Starting ₹3,999</span>
+              <a href="#" class="traditional-link">View Collection <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Traditional Card 3 -->
+        <div class="traditional-card" id="trad-3">
+          <div class="traditional-img">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=700&q=80" alt="Wedding Collection"
+              loading="lazy">
+            <div class="traditional-label">Premium</div>
+          </div>
+          <div class="traditional-info">
+            <div class="traditional-tag">Wedding Special</div>
+            <h3>Bridal & Groom Collection</h3>
+            <p>Regal wedding ensembles featuring intricate gold zari work, perfect for the grandest Haryanvi
+              celebrations.</p>
+            <div class="traditional-meta">
+              <span class="traditional-price">Starting ₹9,999</span>
+              <a href="#" class="traditional-link">View Collection <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Customer Love</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+      </div>
+      <div class="testimonials-slider" id="testimonials-slider">
+        <div class="testimonial-card active" data-testimonial="0">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"The quality of the kurta set I ordered is absolutely incredible! The embroidery
+            is so detailed and the fabric is premium. Truly feels like wearing a piece of Haryanvi heritage."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RS</div>
+            <div>
+              <strong>Rajesh Singh</strong>
+              <span>Rohtak, Haryana</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-testimonial="1">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"I ordered a ghaghra set for my sister's wedding. It was beyond beautiful — the
+            mirror work was stunning and it fit perfectly. Everyone asked where I got it from!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">PK</div>
+            <div>
+              <strong>Pooja Kumari</strong>
+              <span>Hisar, Haryana</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-testimonial="2">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p class="testimonial-text">"Amazing brand that truly respects our Haryanvi culture! The pagri I ordered was
+            authentic and the dhoti kurta was so comfortable and elegant. Will order again!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SD</div>
+            <div>
+              <strong>Sunil Dahiya</strong>
+              <span>Panipat, Haryana</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-dots">
+        <button class="t-dot active" data-testimonial="0" aria-label="Testimonial 1"></button>
+        <button class="t-dot" data-testimonial="1" aria-label="Testimonial 2"></button>
+        <button class="t-dot" data-testimonial="2" aria-label="Testimonial 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT US ========== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img main-img">
+            <img src="https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=600&q=80"
+              alt="Haryanvi Artisan at Work" loading="lazy">
+          </div>
+          <div class="about-img secondary-img">
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&q=80"
+              alt="Traditional Embroidery" loading="lazy">
+          </div>
+          <div class="about-stats-badge">
+            <span class="stat-number">10+</span>
+            <span class="stat-label">Years of Heritage</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-tag">Our Story</span>
+          <h2 class="section-title left-aligned">Weaving Dreams,<br>Preserving Culture</h2>
+          <p class="about-text">Born in the heartland of Haryana, <strong>Haryanvi Vastra Vibes</strong> is more than a
+            clothing brand — it's a tribute to the bold, vibrant spirit of Haryanvi culture. Every stitch in our
+            garments tells a story of generations of artisans who poured their heart into creating timeless pieces.</p>
+          <p class="about-text">We blend centuries-old embroidery techniques like <em>Phulkari</em> and <em>Gota
+              Patti</em> with contemporary silhouettes to create fashion that resonates with the modern Indian while
+            staying true to its roots.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fas fa-hands"></i></div>
+              <div>
+                <strong>100% Handcrafted</strong>
+                <span>Every piece made with love</span>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fas fa-seedling"></i></div>
+              <div>
+                <strong>Sustainable Fabrics</strong>
+                <span>Eco-friendly & organic</span>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fas fa-users"></i></div>
+              <div>
+                <strong>500+ Artisans</strong>
+                <span>Empowering local communities</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">
+            <span>Get In Touch</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== INSTAGRAM FEED ========== -->
+  <section class="instagram-section">
+    <div class="section-header">
+      <span class="section-tag">@haryanvivastravibes</span>
+      <h2 class="section-title">Follow Our Vibe</h2>
+    </div>
+    <div class="instagram-grid">
+      <a href="#" class="insta-item" aria-label="Instagram post 1">
+        <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=400&q=80" alt="Instagram post"
+          loading="lazy">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </a>
+      <a href="#" class="insta-item" aria-label="Instagram post 2">
+        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&q=80" alt="Instagram post"
+          loading="lazy">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </a>
+      <a href="#" class="insta-item" aria-label="Instagram post 3">
+        <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&q=80" alt="Instagram post"
+          loading="lazy">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </a>
+      <a href="#" class="insta-item" aria-label="Instagram post 4">
+        <img src="https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=400&q=80" alt="Instagram post"
+          loading="lazy">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </a>
+      <a href="#" class="insta-item" aria-label="Instagram post 5">
+        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80" alt="Instagram post"
+          loading="lazy">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </a>
+      <a href="#" class="insta-item" aria-label="Instagram post 6">
+        <img src="https://images.unsplash.com/photo-1604695573706-53170668f6a6?w=400&q=80" alt="Instagram post"
+          loading="lazy">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER ========== -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-content">
+        <div class="newsletter-text">
+          <h2>Join the <span class="accent">Vibes</span> Family</h2>
+          <p>Subscribe for exclusive offers, new collections, and a 10% discount on your first order!</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <div class="newsletter-input-group">
+            <input type="email" placeholder="Enter your email" required id="newsletter-email">
+            <button type="submit" class="btn btn-primary">
+              <span>Subscribe</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Reach Out</span>
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-desc">Have questions or want a custom order? We'd love to hear from you!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info-cards">
+          <div class="contact-card" id="contact-phone">
+            <div class="contact-card-icon"><i class="fas fa-phone-alt"></i></div>
+            <h3>Call Us</h3>
+            <p>+91 98765 43210</p>
+            <span>Mon–Sat, 10AM–7PM</span>
+          </div>
+          <div class="contact-card" id="contact-email">
+            <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+            <h3>Email Us</h3>
+            <p>hello@haryanvivastravibes.in</p>
+            <span>We reply within 24 hours</span>
+          </div>
+          <div class="contact-card" id="contact-location">
+            <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <h3>Visit Us</h3>
+            <p>Main Market, Rohtak Road</p>
+            <span>Haryana, India — 124001</span>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="your@email.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="How can we help?">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell us more..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col brand-col">
+            <a href="#home" class="footer-logo">
+              <span class="logo-icon">𑁍</span>
+              <div class="logo-text">
+                <span class="brand-name">Haryanvi Vastra Vibes</span>
+                <span class="brand-tagline">Tradition Meets Style</span>
+              </div>
+            </a>
+            <p>Celebrating the bold heritage of Haryanvi culture through meticulously handcrafted apparel that bridges
+              tradition and modern fashion.</p>
+            <div class="social-links">
+              <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" class="social-icon" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#shop">Shop</a></li>
+              <li><a href="#new-arrivals">New Arrivals</a></li>
+              <li><a href="#traditional">Traditional</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Collections</h4>
+            <ul>
+              <li><a href="#">Men's Kurtas</a></li>
+              <li><a href="#">Women's Ghaghra</a></li>
+              <li><a href="#">Dupattas & Odhni</a></li>
+              <li><a href="#">Wedding Wear</a></li>
+              <li><a href="#">Accessories</a></li>
+              <li><a href="#">Festive Specials</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Customer Service</h4>
+            <ul>
+              <li><a href="#">Track Order</a></li>
+              <li><a href="#">Shipping Policy</a></li>
+              <li><a href="#">Return & Exchange</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Haryanvi Vastra Vibes. All rights reserved. Made with <i class="fas fa-heart"
+            style="color: var(--maroon);"></i> in Haryana</p>
+        <div class="payment-icons">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-paypal"></i>
+          <i class="fab fa-google-pay"></i>
+          <i class="fab fa-cc-amex"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== BACK TO TOP ========== -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ========== QUICK VIEW MODAL ========== -->
+  <div class="modal-overlay" id="quick-view-modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close"><i class="fas fa-times"></i></button>
+      <div class="modal-body">
+        <div class="modal-img">
+          <img src="" alt="Product" id="modal-img">
+        </div>
+        <div class="modal-info">
+          <span class="product-category" id="modal-category"></span>
+          <h2 id="modal-name"></h2>
+          <div class="product-rating" id="modal-rating"></div>
+          <div class="product-price" id="modal-price"></div>
+          <p class="modal-desc">Premium quality fabric with intricate hand-embroidered details. Comfortable fit designed
+            for all-day wear during festivals, weddings, and special occasions.</p>
+          <div class="modal-sizes">
+            <strong>Size:</strong>
+            <div class="size-options">
+              <button class="size-btn">S</button>
+              <button class="size-btn active">M</button>
+              <button class="size-btn">L</button>
+              <button class="size-btn">XL</button>
+              <button class="size-btn">XXL</button>
+            </div>
+          </div>
+          <div class="modal-actions">
+            <button class="btn btn-primary btn-full"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+            <button class="btn btn-outline"><i class="far fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
