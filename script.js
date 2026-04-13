@@ -311,3 +311,24 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         }
     });
 });
+
+// ===== CHATBOT WIDGET =====
+const chatbotToggle = document.getElementById('chatbot-toggle');
+const chatbotWindow = document.getElementById('chatbot-window');
+const chatbotIconOpen = document.getElementById('chatbot-icon-open');
+const chatbotIconClose = document.getElementById('chatbot-icon-close');
+
+chatbotToggle.addEventListener('click', () => {
+    const isOpen = chatbotWindow.classList.toggle('active');
+    chatbotIconOpen.style.display = isOpen ? 'none' : '';
+    chatbotIconClose.style.display = isOpen ? '' : 'none';
+});
+
+// Close chatbot when clicking outside
+document.addEventListener('click', (e) => {
+    if (!e.target.closest('.chatbot-widget') && chatbotWindow.classList.contains('active')) {
+        chatbotWindow.classList.remove('active');
+        chatbotIconOpen.style.display = '';
+        chatbotIconClose.style.display = 'none';
+    }
+});
